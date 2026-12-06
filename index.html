@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOMENTY | Vintage Goods & Memories</title>
+<style>
+:root{--paper:#f3eddf;--ink:#493b30;--muted:#8c7965;--line:#c9b99f;--brown:#594638}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Noto Serif KR",serif}
+.wrap{max-width:980px;margin:auto;padding:18px}.head{text-align:center;padding:38px 8px 28px}.eyebrow{font:11px Arial;letter-spacing:.3em;color:var(--muted)}h1{font-size:clamp(38px,8vw,64px);font-weight:400;letter-spacing:.14em;margin:12px 0}.sub{font:11px Arial;letter-spacing:.25em}
+.hero{background:#d9c9ae;display:grid;grid-template-columns:1fr 1fr;min-height:270px;padding:25px;gap:15px;align-items:center}.hero h2{font-size:clamp(27px,5vw,44px);font-weight:400;line-height:1.1}.hero p{font-size:14px;line-height:1.7}.hero-art{background:#f2e9d8;border:9px solid #f8f2e6;aspect-ratio:4/5;max-width:230px;width:100%;margin:auto;display:grid;place-content:center;text-align:center;box-shadow:0 8px 18px #6e594333;transform:rotate(3deg)}.hero-art strong{font-size:28px;font-weight:400}.hero-art span{font-size:36px;margin:14px}
+button{cursor:pointer;border:0}.btn{background:var(--brown);color:#fffaf0;padding:11px 16px;font-size:12px}.section-title{display:flex;justify-content:space-between;border-block:1px solid var(--line);padding:14px 0;margin:20px 0 14px;font:12px Arial;letter-spacing:.14em}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.tab{border:1px solid #b9a68e;padding:8px 13px;border-radius:30px;background:transparent;color:var(--ink);font-size:11px}.tab.active{background:var(--brown);color:white}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.product{background:#faf7ef;border:1px solid #ded2bd}.art{height:185px;display:grid;place-items:center;background:#d8c7b1;overflow:hidden}.mock{width:90px;height:125px;background:#f7efdf;box-shadow:0 5px 12px #59463833;display:grid;place-content:center;text-align:center;font-size:35px;transform:rotate(-4deg)}.details{padding:13px}.details h3{font-size:15px;font-weight:400;margin:0 0 5px}.details small{color:var(--muted)}.price-row{display:flex;justify-content:space-between;align-items:center;margin-top:13px}.price-row b{font-size:14px}.price-row button{background:var(--brown);color:white;padding:8px 10px;font-size:11px}.panel{background:#e9dfcd;padding:20px;margin:22px 0}.panel h2{font-size:25px;font-weight:400;font-style:italic;margin:5px 0}.panel p{font-size:13px;line-height:1.6}.panel input{max-width:100%;font:12px Arial}.preview{max-height:220px;max-width:100%;display:block;margin:12px auto;border:6px solid white}.bag{border:1px solid var(--line);padding:18px;margin:22px 0}.bag h2{font-size:22px;font-weight:400;font-style:italic}.bagrow{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #ded2bd;font-size:13px;gap:10px}.total{display:flex;justify-content:space-between;padding:14px 0}.note{font-size:11px;color:var(--muted);line-height:1.6}footer{text-align:center;padding:25px;border-top:1px solid var(--line);font-size:11px;letter-spacing:.16em}
+@media(max-width:650px){.wrap{padding:12px}.grid{grid-template-columns:repeat(2,1fr);gap:9px}.art{height:145px}.hero{min-height:210px;padding:16px}.details{padding:10px}.hero p{font-size:12px}}
+</style></head>
+<body><main class="wrap">
+<header class="head"><div class="eyebrow">A LITTLE PIECE OF YOUR MOMENT</div><h1>MOMENTY</h1><div class="sub">VINTAGE GOODS & MEMORIES</div><p class="eyebrow">EST. 2026　✳　MADE WITH LOVE</p></header>
+<section class="hero"><div><div class="eyebrow">COLLECT YOUR MOMENTS</div><h2>Little things,<br><i>lasting memories.</i></h2><p>평범한 순간도 특별한 기념품으로.<br>나만의 작은 추억을 모아보세요.</p><button class="btn" onclick="document.querySelector('#collection').scrollIntoView({behavior:'smooth'})">SHOP NOW ↗</button></div><div class="hero-art"><span>✿</span><strong>MOMENTY</strong><p class="eyebrow">SAVE THE MOMENT</p><span>☼</span></div></section>
+<div class="section-title"><span>✳ OUR COLLECTION</span><span id="count">BAG (0)</span></div>
+<section id="collection"><div class="filters"><button class="tab active" data-filter="all">ALL</button><button class="tab" data-filter="photo">PHOTO</button><button class="tab" data-filter="paper">PAPER</button><button class="tab" data-filter="goods">GOODS</button></div><div class="grid" id="products"></div></section>
+<section class="panel"><div class="eyebrow">✳ CUSTOM MADE</div><h2>Your photo, your moment.</h2><p>사진을 선택해 나만의 굿즈 디자인을 미리 확인해 보세요. 선택한 사진은 이 화면에서만 미리보기로 표시됩니다.</p><input type="file" id="upload" accept="image/*"><img id="preview" class="preview" hidden alt="선택한 사진 미리보기"></section>
+<section class="bag"><h2>Your Shopping Bag</h2><div id="items" class="note">아직 담긴 상품이 없어요.</div><div class="total"><b>TOTAL</b><b id="total">₩0</b></div><button class="btn" id="order">주문 내역 확인하기</button><p class="note">현재는 포트폴리오용 미리보기입니다. 실제 주문·결제·배송 기능은 연결되어 있지 않습니다.</p></section>
+<footer><div style="font-size:25px;margin-bottom:8px">MOMENTY</div>KEEP YOUR MOMENTS FOREVER<br><p>✳　♡　✳</p><span style="color:#8c7965">A LITTLE SHOP FULL OF MEMORIES · 2026</span></footer>
+</main>
+<script>
+const products=[
+{name:"Vintage Photocard",ko:"포토카드",price:2000,cat:"photo",symbol:"☼",bg:"#d8c7b1"},
+{name:"Memory Sticker Pack",ko:"빈티지 스티커",price:3500,cat:"paper",symbol:"✿",bg:"#e5d5c4"},
+{name:"My Photo Keyring",ko:"아크릴 키링",price:7000,cat:"goods",symbol:"♡",bg:"#d6c9b5"},
+{name:"Dear You Postcard",ko:"감성 엽서",price:2500,cat:"paper",symbol:"☼",bg:"#e1d1bc"},
+{name:"Slow Days Poster",ko:"빈티지 포스터",price:5000,cat:"paper",symbol:"☾",bg:"#cbbba4"},
+{name:"Photo Phone Case",ko:"포토 폰케이스",price:15000,cat:"goods",symbol:"✿",bg:"#dfd2be"},
+{name:"Little Memory Set",ko:"기타 굿즈 세트",price:9000,cat:"goods",symbol:"✧",bg:"#d8c7b1"}];
+let cart=[];
+const won=n=>"₩"+n.toLocaleString("ko-KR");
+function drawProducts(filter="all"){document.querySelector("#products").innerHTML=products.filter(p=>filter==="all"||p.cat===filter).map((p)=>`<article class="product"><div class="art" style="background:${p.bg}"><div class="mock">${p.symbol}<div style="font:9px Arial;letter-spacing:2px">MOMENT</div></div></div><div class="details"><h3>${p.name}</h3><small>${p.ko}</small><div class="price-row"><b>${won(p.price)}</b><button data-name="${p.name}" data-price="${p.price}">＋ 담기</button></div></div></article>`).join("");document.querySelectorAll("#products button").forEach(b=>b.onclick=()=>{cart.push({name:b.dataset.name,price:+b.dataset.price});drawCart()})}
+function drawCart(){document.querySelector("#count").textContent=`BAG (${cart.length})`;document.querySelector("#items").innerHTML=cart.length?cart.map((p,i)=>`<div class="bagrow"><span>${p.name}</span><span>${won(p.price)} <button data-i="${i}">×</button></span></div>`).join(""):"아직 담긴 상품이 없어요.";document.querySelector("#total").textContent=won(cart.reduce((s,p)=>s+p.price,0));document.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.i,1);drawCart()})}
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));b.classList.add("active");drawProducts(b.dataset.filter)});
+document.querySelector("#upload").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const img=document.querySelector("#preview");img.src=r.result;img.hidden=false};r.readAsDataURL(f)};
+document.querySelector("#order").onclick=()=>alert(cart.length?`장바구니 ${cart.length}개 / 합계 ${won(cart.reduce((s,p)=>s+p.price,0))}\n\n현재는 미리보기이며 실제 주문·결제는 진행되지 않습니다.`:"먼저 상품을 장바구니에 담아주세요!");
+drawProducts();drawCart();
+</script></body></html>
